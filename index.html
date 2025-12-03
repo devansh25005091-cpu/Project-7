@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Big Bash Event Planning</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body { background-color: #e6e6fa; font-family: Impact, sans-serif; text-align: center; color: #4b0082; }
+  h1 { background: orange; border: 5px dotted purple; padding: 10px; text-transform: uppercase; }
+  .box { border: 3px solid #ff00ff; background: white; width: 80%; margin: 15px auto; padding: 10px; font-family: Arial, sans-serif; }
+  .event { display: inline-block; border: 1px dashed black; padding: 5px; margin: 5px; background: yellow; width: 40%; }
+  button { background: #00ff00; font-size: 20px; border: 3px outset #006400; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<h1>🎉 Big Bash Events 🎉</h1>
+
+<div class="box">
+  <h2>We Plan Everything!</h2>
+  <div class="event"><h3>Weddings</h3><p>Very romantic. Premium arrangment</p></div>
+  <div class="event"><h3>Birthdays</h3><p>We have the best birthday games.</p></div>
+</div>
+
+<div class="box">
+  <h2>What People Say</h2>
+  <p><i>"Great Service , Great Arrangment"</i> - Gouransh</p>
+  <p><i>"They planned my brother's wedding perfectly."</i> - Devansh</p>
+</div>
+
+<div class="box">
+  <h2>Book Us Now!</h2>
+  Name: <input type="text" id="nameBox"><br><br>
+  Event Type: 
+  <select id="typeBox">
+    <option>Wedding</option>
+    <option>Party</option>
+  </select><br><br>
+  <button onclick="bookEvent()">PLAN IT!</button>
+</div>
+
+<script>
+  function bookEvent() {
+    var name = document.getElementById("nameBox").value;
+    var type = document.getElementById("typeBox").value;
+    
+    if (name === "") {
+      alert("Please type a name!");
+    } else {
+      alert("Congrats " + name + "! We will start planning your " + type + " right now!");
+    }
+  }
+</script>
+
+</body>
+</html>
